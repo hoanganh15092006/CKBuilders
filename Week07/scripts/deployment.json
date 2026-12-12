@@ -1,0 +1,14 @@
+{
+  "network": "testnet",
+  "contractName": "hoanganh-hashlock",
+  "deployTxHash": "0x081fa2525aa77f4ce135788b69bbb262fe57dde94f6f2bb2aa8739b4f43dfc2d",
+  "outPoint": {
+    "txHash": "0x081fa2525aa77f4ce135788b69bbb262fe57dde94f6f2bb2aa8739b4f43dfc2d",
+    "index": 0
+  },
+  "typeIdArgs": "0xeca977b6a14ce1757a8ac97450b20f9b2f5a7c2627925899f541486c5f6973f9",
+  "codeHash": "0x25171816ee1490ee2b7df61c261e6e9b7e3139ac0424a3d6d4ea35fdab8d41c5",
+  "hashType": "type",
+  "binaryBytes": 49576,
+  "deployer": "ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsq2prryvze6fhufxkgjx35psh7w70k3hz7c3mtl4d"
+}
