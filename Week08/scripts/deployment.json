@@ -1,0 +1,14 @@
+{
+  "network": "testnet",
+  "contractName": "hoanganh-counter",
+  "deployTxHash": "0x5d86df1f69274766eec7f3b7ab5cf6cb9894e5a84b0a7428cbc230e3d5e316b3",
+  "outPoint": {
+    "txHash": "0x5d86df1f69274766eec7f3b7ab5cf6cb9894e5a84b0a7428cbc230e3d5e316b3",
+    "index": 0
+  },
+  "typeIdArgs": "0x33aec1def4c5ace1776837d3f11429bcfcfac9d6042879db6db8890c4302d5e8",
+  "codeHash": "0x74970e9c687d34920d601c858653b4cb050a70603a499eb94ad253e0cc31e012",
+  "hashType": "type",
+  "binaryBytes": 28136,
+  "deployer": "ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsq2prryvze6fhufxkgjx35psh7w70k3hz7c3mtl4d"
+}

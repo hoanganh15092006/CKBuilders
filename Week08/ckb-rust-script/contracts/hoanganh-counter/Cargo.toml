@@ -1,0 +1,12 @@
+[package]
+name = "hoanganh-counter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ckb-std = "1.1"
+molecule = { version = "0.9", default-features = false }
+
+[features]
+library = []
+native-simulator = ["library", "ckb-std/native-simulator"]

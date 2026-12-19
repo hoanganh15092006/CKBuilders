@@ -1,0 +1,6 @@
+array Uint64 [byte; 8];
+
+struct CounterState {
+    count: Uint64,
+    step: Uint64,
+}
