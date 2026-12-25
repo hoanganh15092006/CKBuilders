@@ -1,0 +1,14 @@
+{
+  "network": "testnet",
+  "contractName": "hoanganh-ssri-token",
+  "deployTxHash": "0xe1fc8d5434158f7684b3be06d25a8340b28cc5da7bd586b0051f28e5592f3744",
+  "outPoint": {
+    "txHash": "0xe1fc8d5434158f7684b3be06d25a8340b28cc5da7bd586b0051f28e5592f3744",
+    "index": 0
+  },
+  "typeIdArgs": "0x6135e762ad2d4ec264714025eba2f5a90b397f05e43a96de17f5827938c36062",
+  "codeHash": "0x98c0e3785b30d83b1c9d1243d79d7998714433c945d531e162de6a6f4f34fd70",
+  "hashType": "type",
+  "binaryBytes": 58224,
+  "deployer": "ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsq2prryvze6fhufxkgjx35psh7w70k3hz7c3mtl4d"
+}
