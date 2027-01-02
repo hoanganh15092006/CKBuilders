@@ -1,0 +1,14 @@
+{
+  "network": "testnet",
+  "contractName": "hoanganh-xudt-cap",
+  "deployTxHash": "0xb8fb24a79a1336c272875762eb80a1e3ee1c17e51c19ce8dcb3fdcedaebd5e35",
+  "outPoint": {
+    "txHash": "0xb8fb24a79a1336c272875762eb80a1e3ee1c17e51c19ce8dcb3fdcedaebd5e35",
+    "index": 0
+  },
+  "typeIdArgs": "0x6ba20b10c90fbf515bd5da4a5c1aca06cb0278b05f65f0bd1e70d2a30ac35ecc",
+  "codeHash": "0xf463d7830b2894b47b83763d42b11bc3131fa38c2a215af1b5cc0c0f3ef202aa",
+  "hashType": "type",
+  "binaryBytes": 44120,
+  "deployer": "ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsq2prryvze6fhufxkgjx35psh7w70k3hz7c3mtl4d"
+}
